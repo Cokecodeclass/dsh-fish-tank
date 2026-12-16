@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Fish Tank",
+    "description": "Click the fish below the composer. The percentage shows context used. Higher water means more context left. When usage is unknown (--), the tank shows a default level. Tap open water to feed the fish or tap a fish to startle it. Use ⋯ to change the scene and school. Preferences stay local. No extra model requests."
+  }
+}

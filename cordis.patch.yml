@@ -1,0 +1,3 @@
+- insert:
+    - id: fish-tank
+      name: '@cokecodeclass/dsh-fish-tank'
